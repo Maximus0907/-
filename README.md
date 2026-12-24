@@ -1,4 +1,4 @@
-# Программа для игры в «Морской бой»
+# Программа для игры в «Морской бой» (версия main)
 
 <img src="java.jpg" width="100">
 <img src="banner-intellij-idea.jpg" width="100">
