@@ -33,6 +33,12 @@ public class Main {
         }
         System.out.println();
 
+        Map<String, Integer> freq = countWordFrequency(words);
+        System.out.println("Частота слов:");
+        for (Map.Entry<String, Integer> e : freq.entrySet()) {
+            System.out.println(e.getKey() + ": " + e.getValue());
+        }
+
         scanner.close();
     }
 
@@ -50,5 +56,15 @@ public class Main {
         }
 
         return result.toString().trim();
+    }
+
+    static Map<String, Integer> countWordFrequency(String[] words) {
+        Map<String, Integer> freq = new HashMap<>();
+        for (String word : words) {
+            if (!word.isEmpty()) {
+                freq.put(word, freq.getOrDefault(word, 0) + 1);
+            }
+        }
+        return freq;
     }
 }
