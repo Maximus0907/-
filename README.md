@@ -1,4 +1,4 @@
-# Программа для игры в «Морской бой» (версия main)
+# Программа для игры в «Морской бой» (версия main + feature: подсчёт частоты слов)
 
 <img src="java.jpg" width="100">
 <img src="banner-intellij-idea.jpg" width="100">
