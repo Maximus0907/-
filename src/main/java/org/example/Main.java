@@ -33,6 +33,12 @@ public class Main {
         }
         System.out.println();
 
+        Map<String, Integer> freq = countWordFrequency(words);
+        System.out.println("Частота слов:");
+        for (Map.Entry<String, Integer> e : freq.entrySet()) {
+            System.out.println(e.getKey() + ": " + e.getValue());
+        }
+
         scanner.close();
     }
 
